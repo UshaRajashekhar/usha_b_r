@@ -1,0 +1,17 @@
+<beans xmlns="http://www.springframework.org/schema/beans" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xmlns:p="http://www.springframework.org/schema/p" 
+xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+
+
+<bean id="aobj" class="com.spring.core.A">
+<property name="a" value="1"/>
+<property name="msg" value="Aclass"></property>
+</bean>
+<bean id="bobj" class="com.spring.core.B">
+<constructor-arg value="20"/>
+<constructor-arg value="Bclass"></constructor-arg>
+</bean>
+<bean id="hello" class="com.spring.core.Hello" autowire="byName"></bean>
+
+</beans>

@@ -1,0 +1,17 @@
+<beans xmlns="http://www.springframework.org/schema/beans" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xmlns:p="http://www.springframework.org/schema/p" 
+xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+
+<bean id="q" class="com.java.spring.singletonpattern.QuestionClassDI" >
+<constructor-arg name="id" value="1212"/>
+<constructor-arg name="name" value="what is java ??"/>
+<constructor-arg> 
+<list>
+<value>java is programming language </value>
+<value>its a API documment contains set and interface</value>
+</list>
+</constructor-arg>
+
+</bean>
+</beans>
